@@ -2,7 +2,7 @@
 // layout by @g0ldyosh
 {
 	"courseDescription":[
-		{"text":"-- A Snowy Evening --","Type":2},
+		{"text":"A Snowy Evening","Type":2},
 		{"text":"","starMask":1,"offset":28,"Type":1}
 	],
 	"secretDescription":[],
