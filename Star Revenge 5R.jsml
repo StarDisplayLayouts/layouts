@@ -1,1 +1,48 @@
-{"courseDescription":[{"text":"Main Courses","Type":2},{"text":"01","starMask":255,"offset":12,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"02","starMask":255,"offset":13,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"03","starMask":255,"offset":14,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"04","starMask":255,"offset":15,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"05","starMask":255,"offset":16,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"06","starMask":255,"offset":17,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"07","starMask":255,"offset":18,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"","Type":2},{"text":"Missingno's Park","Type":2},{"text":"","starMask":130,"offset":27,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"Vaporspace","Type":2},{"text":"","starMask":129,"offset":28,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"Boss ->","starMask":132,"offset":29,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"The End","Type":2},{"text":"","starMask":131,"offset":30,"highlightStarMask":0,"highlightOffset":0,"Type":1}],"secretDescription":[{"text":"Overworld Stars","Type":2},{"text":"","starMask":231,"offset":8,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"Cap Stages","Type":2},{"text":"MC","starMask":131,"offset":31,"highlightStarMask":4,"highlightOffset":11,"Type":1},{"text":"WC","starMask":129,"offset":32,"highlightStarMask":2,"highlightOffset":11,"Type":1},{"text":"Underground Slide","Type":2},{"text":"","starMask":134,"offset":35,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"Fogwood Forest","Type":2},{"text":"","starMask":131,"offset":34,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"Reverse Castle","Type":2},{"text":"","starMask":129,"offset":33,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"Blue Realm Core","Type":2},{"text":"","starMask":129,"offset":20,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"     <- Boss","starMask":129,"offset":21,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"Nightmare Factory","Type":2},{"text":"","starMask":129,"offset":19,"highlightStarMask":0,"highlightOffset":0,"Type":1}],"goldStar":"iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAOvAAADrwBlbxySQAAA5VJREFUOE+9lH1MlWUYxp/DCTKbzA9Qao62jEKL0q2PjRqtyWZFnRn4RSwh6cihg24VTQzhVIsZrUGkFn5siSVmbhikRUHApLawER8qaREKA89BSEk9HE7n5fl1H323WmNs8UfXdu199z7vc+26r/u5HzUZplXowhv2gHrR26uSR28zP08dsS3kzT0qgnbjrFqsI83PU4CLkPAfderSYZqSeuGOSkYsOb73VMSFW8w//iM+wzrzuK5P8UOpATlumLNDnDq8xcrutSn7Hzb1zJBNrRCu9dhU3phNveZ+0Nw9MWa16OosHzQFoGoElrdDRLmhw1w+w5rvNUKcI0aI45IRsmHIsOT5DbXRfdjc+i+IO2FYbKeu2SpiPeKw/ZJm9zk/jg549BjEHIH5lRC5G25+X2N1ifvUoTpT4W8saNN339qiDwfFNl/Q7lbAK2zs6OHxVWlkH2qm6CKkd8ITsnhf3TjhuwJY3hDB5931poxS8Sd0ysJeXg8/rqsW9INjHGQP+w4eoHj7B7R7fDi3FJHwrJ2s/UcoPAdpXRD3NUx70whm26CcfWuuiS3u0umxp/VAjIgsGoZ1ktf3IhbEjtISEp9azt6vmjnmNoiLW8Kdy9ZQOADJP0nZH0NItggm9Gy6JhbEklP6TNQvumdOv/YlSld3/QmDGsaFY4EARdvKiY5ZyId1bTyZvp747AI2SxVJP8BcyU85A6iUvgJTTqn7u/Q9Ed06JrRGl0Y1aZ38MxySnE5fhSvismTPfqKib2drfQdv/+rhldYhXvoNljbATOmaetWPyulzmXL/wCaiVYUunl0LyySfikHolmPT0NlH8cF6Sk5dplTiKJIz6TwJj9RqZrwrgnnjMpqeCQSDeIcotVeXzZBxy5KcGkXg5Ch8I8LbpMwicZbXDRkn4LHvIOpTyXCLdHj1YK6pMAFcTA+t0OUPt2p32XmolUZtF1e5Z+G5Nkhs1jzw7TiLjgaI/CSAtUBcZl6tVJmTTcpOQud/oWsyzkBZH2yQZ3wjzPsIQqURlhIDy1s+LIU+KXlMchSX6wa+NHdPjOkHdFWCOEqVA3nv5wY3vTxsqNVuQ2V4DJUlfOH8ddrlfaPkmDmZ4EqslkJ/dXQN3FUPNxaPedRKz3r1UK9NJQnT+q9zrUmHXA6Tlqxknp3eprBymQShsl/+Xa3Qs83FKUDuQ5U7mq/ydbXKEa66uFM9fWWeufp/Qqm/AP8Efj7l/CVsAAAAAElFTkSuQmCC","darkStar":"iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAOvAAADrwBlbxySQAAAyJJREFUOE+9VElIW1EU/VTaRZeF0hakXUhXLS67dO9GkCK0uujKbEScoonGDM7GKYljIoojdcLErxiHhBoUVBQcNkpBGwrGdGEkgtDNJ6f3Ph7YVm2xix54/OG9d9695577lD+hpqbG4nK5UFFR8bWkpOSF/P3vaG9vN/b19cFkMoXz8/Mfy993h9VqvVdfX/9+fHw85PV60dHRESdSZ25u7jO55G7IyspKamhoCC4uLmJ9fR1LS0toaWlBUVGRvbi4OKO0tDTj52dlZWVGWVnZG7n9ZjQ2NqorKysIh8M4PDzE9PQ07HZ7wmw2a0SglZeXi0FEmsVi0fR6vU9u/RWTk5NJFOEDSnN2d3cX8Xgc0WgUW1tbWFhYwOjoKLq7u8HF4qhJGjQ1NYGIA5LiCm1tba+am5t9PT09s4FAIBqLxcBg4szMTEHE7z6fDyMjI6B1qKurE6QUYVDSKApV8u3Q0JCNJry9vb1YXV0Fk/Gmzs5ORCIRGI1GQcrfPM/FYsLq6mq21SfS950gc7vdH8gekbGxMTCZqqo4OTkRkXFa6enpmJubE1qmpqYiLS1NFGpqagpOpxM2mw0FBQUGQcYgws+kxRcS/DvZBDs7O7i8vEQikYCmaWhtbUVKSoogzc7ORk5ODtbW1sABsIZUEBQWFpolnaKQLq+J7CWF7qBIE3zywcEBzs7ORJQcdXJysogoFAqJVJeXl0ESCe2o4iDrWCXdFcjMz2tra+0OhwMTExPY29vDxcUF9vf3MTw8LMj4fWNjA/Pz8+jv7wetFxFSQa4TMmjiKZ3oYhtQlXF8fIzz83Ocnp5ie3tbFCMYDGJmZgaDg4NCDup3JtRLiuvQ6XQPq6qq3OS3KJMcHR0JD/IBnC4Tke7cjsJ/tBZk8I9U5ds7hUjv0+nsRWxubsLv92NgYEAUgW3CaVLHCP34yamTjn65/WZQKl7Wkluuq6uLbxyNrrBrg7LVSH9O+3ZCvhzoZJVT83g87LVvZA1dXl6euAx+H3+9HLifyf0hbjWOjrokRlE8ktN3B9+HdKqJ+lQl0VWDweAh4Z/I6f8JRfkBc7dyX6r8Ke0AAAAASUVORK5CYII=","redOutline":null,"greenOutline":null,"invertedStar":null,"starAmount":"70","starsShown":7,"useEmptyStars":false}
+// Star Revenge 5: Neo Blue Realm
+// layout edited by @g0ldyosh
+{
+	"courseDescription":[
+		{"text":"Main Courses","Type":2},
+		{"text":"01","starMask":127,"offset":12,"Type":1},
+		{"text":"02","starMask":127,"offset":13,"Type":1},
+		{"text":"03","starMask":127,"offset":14,"Type":1},
+		{"text":"04","starMask":127,"offset":15,"Type":1},
+		{"text":"05","starMask":127,"offset":16,"Type":1},
+		{"text":"06","starMask":127,"offset":17,"Type":1},
+		{"text":"07","starMask":127,"offset":18,"Type":1},
+		{"text":"","Type":2},
+		{"text":"Missingno's Park","Type":2},
+		{"text":"","starMask":2,"offset":27,"Type":1},
+		{"text":"Vaporspace","Type":2},
+		{"text":"","starMask":1,"offset":28,"Type":1},
+		{"text":"","starMask":4,"offset":29,"Type":1},
+		{"text":"The End (1)","Type":2},
+		{"text":"","starMask":2,"offset":30,"Type":1}
+	],
+	"secretDescription":[
+		{"text":"Overworld","Type":2},
+		{"text":"","starMask":103,"offset":8,"Type":1},
+		{"text":"Cap Courses","Type":2},
+		{"text":"WC","starMask":1,"offset":32,"highlightStarMask":2,"highlightOffset":11,"Type":1},
+		{"text":"MC","starMask":3,"offset":31,"highlightStarMask":4,"highlightOffset":11,"Type":1},
+		{"text":"Underground Slide","Type":2},
+		{"text":"","starMask":6,"offset":35,"Type":1},
+		{"text":"Fogwood Forest","Type":2},
+		{"text":"","starMask":3,"offset":34,"Type":1},
+		{"text":"Reverse Castle Blaudia","Type":2},
+		{"text":"","starMask":1,"offset":33,"Type":1},
+		{"text":"Blue Realm Outter Core","Type":2},
+		{"text":"","starMask":1,"offset":20,"Type":1},
+		{"text":"","starMask":1,"offset":21,"Type":1},
+		{"text":"The End (2)","Type":2},
+		{"text":"","starMask":1,"offset":30,"Type":1},
+		{"text":"Nightmare Factory","Type":2},
+		{"text":"","starMask":1,"offset":19,"Type":1}
+	],
+	"goldStar":
+		"iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAAXNSR0IArs4c6QAAAjFQTFRFR3BMCY/kFX/VEnWcBonOADLpmdr8Im/eAH3ABDzlGrDyATvmQ875jOD/OrKyADPgADfTAEjbAHDSLpL5ad//Al7bnuP/PdP/AJjSFpnjAVO9H47sADHpAGnMAEXIAGy0fOD/AprUAFy9B2bIMI/6AFiwgNf8QaD2Lc3/RNf/AHuxT73rP9X/MYzzgNz+BJLBAGDTe97/Stj/ADTZTdn/H8r/AHOlADXiADTdRab0OJb/AHipEZr8oOj/KGbxHGfZADHrJpT7AXLbAIDXAIrkADHrKFTuAESnAZ3UAIjVAEWmAYz3fM/5AYj4m9z9hNT+dM75gdL5jNT4Cqb8ac7+OK/8O7f9BZX51/T/fdT/AH32AZD2L7b4F6z/qdD4a8n4cdn+X8L+EJn6KYnfAITxHKD6TMH/tuj/EY/em9L4i9n+k9b6Zcf5Qrz7U737p+L+tdn5quf+weL7yuv/VnuMAEvbAHHXctP/YNv/AIXRCZz6KqT7m+P/Ppz/aKn4V6n8Kq78sOP+otv+z/D/w+f+Hy42hcv0AAAADw8PV5i3FaTwRtP/Xcj/QbP3vez/KlvuBaD3AYjnVartAWzPAHGxTLz4hsX9ZMv/ZrX5IrL/sNb5sdT3hMXiDCtDWpCnfJanMVdogYGBS0tLUdr/ONH/A17PLpvwAIDeIJTxYrr0PJ/pfLbTC3bjcbT9cL7uu+D4pd//VlZWAHLLUKrnecnxodLpv7+/oLfHMWR5rKyspsXdxazU+AAAAEt0Uk5TABsoBU/+/A/9/ioxeTgJa9tDqYgj/u5ogjxmNH11IGT6a671+fdgWk/py/2WcK233MhRyduOkvPq39Lrs9qZzlL5xo/kw/5/886LHDwWugAAAitJREFUeNpjoDqQ1sUvz2ylwohXgXBtrQ0+eSbH+vokFjwKnGqnNaW6sOOUl12ztqB42kRnXPJyyipx61vSJ1VK41CgNHlGQdGsRr9kT+zy8qoZbUXFcUH5bRmKaJ7nkmSRcvdS3RST3Vyc6ZO1YZ2HhIQiiyQXH0hWRkA0KTg4ODwqKiV66tbtLUFbOoOagrKzfXLiAwITNHkY2I1Fo6KiwoNjG8Ly/EsW7Qqct6gz0McnwKeppbi50BBoCLtAaYpvVezMsLSQwNad8312bJsfHw/UnR8R0WfLDvadBVBFUuzM3OlzOhaWBCxYuBFoelBhRES6mAjEkdzmpSneVbGxoZvbO0r8FnS0BvhkFkU01yjwwrwhyMm5IrTa19d7bntn4bz2ksb0gqJ0hQojhEf5WTnre0K9fafMbSuc07q6ryAuO6FbHDkoZFg5Z+R5+07I9cmvyYrMnxVX0W2KGlis/QHVvt7BMTl+Wf7lWY1xCUu4UOS5WesSo72jgQpCIstDQvz8MhdroCiQ6Y8M9fYObwiIDItJS+uJrMlM0EFR4FoXEu4dHlbuPymja0JqaKJ/UJAJsjy7m39odGrY9JXJZZMrM6K9qxOzAitEkBQ41IWkNoT1JpeVCQlxcHAs901K9AlE9qZdXm5ab/JSA1lGoGnyWlM4Jlbl+ukhKbCMyVulrCQIT9xm1pVd/mJIqX3qMnspdpQ0xKKv7ccL56oLczNgAEYeNerkZgCrvKfNUqed0gAAAABJRU5ErkJggg==",
+	"darkStar":
+		"iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAAXNSR0IArs4c6QAAAFdQTFRFR3BMoKCgZGRkwcHBXFxcYmJisrKyX19fs7Oz0tLSzMzMgICAXFxcnJycy8vLXFxc0NDQx8fHwcHBu7u7sbGxp6enoKCgmJiYj4+PhISEfHx8bGxsXFxcEekSJAAAABB0Uk5TABQuUVFpjpSmqru7yN/i6I5wZV0AAAEXSURBVHjarZPbEoMgDEQFxNRWa8Vy5/+/swl4Y6b1qfvm7CEbdqT5u4S49pma2SVwW9T9MuC9qFlcBIwIXIV0mibMP0O4KcDPkHEDnux7gDPvArz6ejJvJQA83AG8nve+7zohBGsgoWL0zjlbACJ29Q0b0A8ebWv0NmHeKLoQm5AggPwCqAzs2/KVKANIiBx+TSwotenoo01E0JIUskmd+pJIBGc1ATtU9QkF0NoYvWJdXVZK3hljrLOWGKREBUDewbosa0j1hCHF7PkQfGasHc8+wxXQ9THm2n2GOTnHPb0P6BbFQIysV4jFBihIjOFxAqaUNUiGcXJYmfMlURPw/RvyCX4ucmjr36wFjDtWKIdrMQn/ec0f7Qoj5jV01pcAAAAASUVORK5CYII=",
+	"starAmount":"70",
+	"starsShown":7
+}
