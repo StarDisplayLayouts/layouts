@@ -1,1 +1,52 @@
-{"courseDescription":[{"text":"Main Courses","Type":2},{"text":"C1","starMask":255,"offset":12,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"C2","starMask":255,"offset":13,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"C3","starMask":255,"offset":14,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"C4","starMask":255,"offset":15,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"C5","starMask":255,"offset":16,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"C6","starMask":255,"offset":17,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"C7","starMask":255,"offset":18,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"C8","starMask":255,"offset":19,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"Misc. Stages","Type":2},{"text":"#1","starMask":143,"offset":31,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"#2","starMask":135,"offset":32,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"#3","starMask":135,"offset":30,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"#4","starMask":129,"offset":35,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"Extra Stars","Type":2},{"text":"","starMask":143,"offset":8,"highlightStarMask":0,"highlightOffset":0,"Type":1}],"secretDescription":[{"text":"Dream Courses","Type":2},{"text":"D1","starMask":255,"offset":20,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"D2","starMask":255,"offset":21,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"D3","starMask":255,"offset":22,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"D4","starMask":255,"offset":23,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"D5","starMask":255,"offset":24,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"D6","starMask":255,"offset":25,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"D7","starMask":255,"offset":26,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"Poisoned Volcano","Type":2},{"text":"","starMask":135,"offset":29,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"Key Bosses","Type":2},{"text":"#1","starMask":129,"offset":27,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"#2","starMask":129,"offset":28,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"Nightmare Void","Type":2},{"text":"#1","starMask":143,"offset":34,"highlightStarMask":0,"highlightOffset":0,"Type":1},{"text":"#2","starMask":143,"offset":33,"highlightStarMask":0,"highlightOffset":0,"Type":1}],"goldStar":"iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAOwQAADsEBuJFr7QAAA4hJREFUOE+9k31MlVUcx3+D4g/bxIzSYr2MbL0yMwuCZMFqqLQeXS+bsbm2pqymZmZCxeSyii1sFDZqkhYKDeVN5EJIXggIwxkgb+ENTNAb9xrgywUKkPtwPh3cs1UL3eiPPtvZ2c55fp/ne87veeRaJFSREl8Lt2dxNjCHO63l/87uDt7e54JtVfQdgJut5dljs+FX8gsvdU9Q5/ZBWQPe4BAyRU7eaj0yO14sxL+kl+qLwOQU1NRD1DIIkMl0EWXMk7NGqBwylkiBEann5VJnxEpVmFU+M4Ueyga18A8TmtshIx1iIlC3zce8Sy6ZkVJjLpPDZrQcMZdLo54rSq3Sf1II/jYdpnQU+7RwRIHzjA+Hw0deLqS+C69Ewdq5I7wgHgxxslJ+JkLsDkvxF5XwYAmU6tneozinT4sOyJEfXUTHvUqK7Rg/6K5/mewlLXaY9YFenpE2npJ2wqW82tKIVMDzDv3y/UwcPK4FA3roYOTn55NUVESHZ4T4hCyiIjfwYZKD2n1D7Nl4nq2hXlZIK2FSWauFa67IysdcL9vxunu14LQeHks2TeLufJbGr+KLhkbaewa4e3EYcUvW0FbqpXzrMNmP+9gsv/KsFCRdkU1TMX6mu5STvdU4x52cx80Io/iYYJLhqSnWFWUQHBqMoymH17bE8ObT2+kuGKNli0mdvssCUXwgTdstnchhX/9DxTTf8wgbP1nMNrWZHGrpwsWQlk7xTkUai+4NoqNjJwPOPLqyyzn16SidG6AhVl94EHwuHpul+xvIHaJi0kNYTzK5nKBTZ3XT1V9J/fepDPbv4fJQMRe+qcWdeonetdAeoxs2F3aJawbhNDyw8H6idh5iqc73mb7FJt3mNvDVoDyZjHe/z0R5Fiq5Bp7zMHYfdMsw+6X+Lcvwb7DLHNUvu5iMPoeZqT/Er3XbU3SlPuPRdZCt59cTYeUOuKGePjlBqxzPb5Wmq/8pINerAbHDkzC4CXpWwbFH4cDDsCkCnngMQsIZkTd0wm9xi4sWOVpplc+M8shBLi/SsnBw3KKTXWfyUYDJ6kCToBtN5iw0L8pqs1PyzD79p7TId1cXUij+NEsZp+dB402oXPmNdElQ74mhVojxcWKiQcAC43eJM5yy1zglPxmtUn2NI08Li6WOJj+dzh+VKRdUhsy3tmcPNvFTeZKsiqVMfaXHDslWabLA2v4/EfkTeYeZVSH5FNEAAAAASUVORK5CYII=","darkStar":"iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAOwQAADsEBuJFr7QAAAzFJREFUOE+9lMtLW1EQxoPSLroslLabdGNXzbr/gS7vwrpIfFUQgqiIj0KiJU0UXxG0iYomKr6QKCJRA0ax0RQVFUHxrVFMqBiNaCWIGJVLpjPDASlai130g+Ek9+b8zsw3c6J4SC6X68vAwADU1dX9qKqqeiMe/7sWFxf1y8vLMD4+HlhbW3shHj9eXq83ZnNzU3N6evr9/Pwctre3w7W1tZacnJzX4iePU39/fywCPZeXlyDLMvj9fmhvbweDwWA2Go1Sfn6+pFarpaSkJF4zMjKk1NTU92L7/VpfXx++uLiAm5sbODw8hJmZGWhra4tWV1fLer1eTk9PlxEip6WlyZmZmXJycvKg2Pq7EBSLJT/d2tpyEfDq6gqOj49hd3cXyE+Px8PZmkwmKCoqgtzcXA6NRvNNIG6Fm95hqYO4utC/o2g0ChRLS0uA5UF3dzcEAgEYGRmhbBmalZXFgRl6BEah2NnZ+bC3t2fCTjoPDg6AMiOQw+EAq9UK+/v7oNPpIDExEex2O8zOzoIYJ4alpKR4EahmGJb40efzBc/OzoCCukowEm1ISEiAoaEhwANBpVJBfHw8l44zCi0tLVBYWEjZ6xhGwhJ96Bc20h85OTlh4PX1NXc3EokANgHi4uK4TPQJsKMMdLvd7CV2HbRarUHgFArMTrWxsfHWZrN9bW5ujo6OjrJP4XCYoU1NTaBUKjkjKpXeT01N8QHkaU1NDTXHKHC3QoOVeJrZYrHAxMQEjwpli7cFurq6YHp6GlZXV2FlZQXGxsbA6XRCZ2cnVFZWQkFBwV0gCaGvGhsbrWT8wsICBINBCIVCPNhzc3N8EGVJo9PX1wcNDQ2AM0k2fBKIu0LoM8zUhqcfzc/Pc1aTk5NcIpVNK/nX09MDFRUVgLeGOu3A+PNNQegThLo6Ojp4c29vL3cUfeb5o89kTXFxMQ81dRob4xbb7xcCnfX19dDa2srGl5WVyRT4NybT9SsvL5dxNuXs7GyZsnwQiBnGYgzTyJjNZhqNEH7X4ipRIJijpKREwgylvLw86W8lE/A7BpSWlhLwJ8Zz8frxQlAMAj5jDIuwY7wUr/+nFIpf2lyUMvsX2f0AAAAASUVORK5CYII=","redOutline":null,"greenOutline":null,"invertedStar":null,"starAmount":"133","starsShown":7,"useEmptyStars":false}
+// Star Revenge 3.5: Vacation of Cursed Dreams
+// layout edited by @g0ldyosh
+{
+	"courseDescription":[
+		{"text":"Main Courses","Type":2},
+		{"text":"01","starMask":127,"offset":12,"Type":1},
+		{"text":"02","starMask":127,"offset":13,"Type":1},
+		{"text":"03","starMask":127,"offset":14,"Type":1},
+		{"text":"04","starMask":127,"offset":15,"Type":1},
+		{"text":"05","starMask":127,"offset":16,"Type":1},
+		{"text":"06","starMask":127,"offset":17,"Type":1},
+		{"text":"07","starMask":127,"offset":18,"Type":1},
+		{"text":"08","starMask":127,"offset":19,"Type":1},
+		{"text":"Side Courses","Type":2},
+		{"text":"OW","starMask":1,"offset":8,"Type":1},
+		{"text":"IH","starMask":15,"offset":31,"highlightStarMask":4,"highlightOffset":11,"Type":1},
+		{"text":"WC","starMask":7,"offset":30,"highlightStarMask":8,"highlightOffset":11,"Type":1},
+		{"text":"SG","starMask":7,"offset":32,"Type":1},
+		{"text":"DS","starMask":2,"offset":8,"highlightStarMask":2,"highlightOffset":11,"Type":1},
+		{"text":"D7","starMask":1,"offset":35,"Type":1},
+		{"text":"","Type":2},
+		{"text":"Illuminati Secret","Type":2},
+		{"text":"","starMask":8,"offset":8,"Type":1}
+	],
+	"secretDescription":[
+		{"text":"Dream Courses","Type":2},
+		{"text":"09","starMask":127,"offset":20,"Type":1},
+		{"text":"10","starMask":127,"offset":21,"Type":1},
+		{"text":"11","starMask":127,"offset":22,"Type":1},
+		{"text":"12","starMask":127,"offset":23,"Type":1},
+		{"text":"13","starMask":127,"offset":24,"Type":1},
+		{"text":"14","starMask":127,"offset":25,"Type":1},
+		{"text":"15","starMask":127,"offset":26,"Type":1},
+		{"text":"","Type":2},
+		{"text":"Poisoned Volcano","Type":2},
+		{"text":"","starMask":7,"offset":29,"Type":1},
+		{"text":"Nightmare Void","Type":2},
+		{"text":"1","starMask":15,"offset":34,"Type":1},
+		{"text":"2","starMask":15,"offset":33,"Type":1},
+		{"text":"Boss Rematches","Type":2},
+		{"text":"1","starMask":1,"offset":27,"Type":1},
+		{"text":"2","starMask":1,"offset":28,"Type":1},
+		{"text":"Sanctuary of Sealing","Type":2},
+		{"text":"","starMask":4,"offset":8,"Type":1}
+	],
+	"goldStar":
+		"iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAABSZJREFUeNrtl39MlHUcxx8tdf5Tri3LZtZWmpmgLkmOdIsJRojDMCHmUOdWJ+APlFjlT6CwZFOUMAVDIxcZdCccd8cdeCCH6MAfwAknIseOX40fkiTyy9097/p8tucZVBs/GtgffbbXnud2t71fz/v73PO9E/6ffzOexfVveB2//cFjCf/CljfV91zdLa+vq9oUuy49NeECq3OaYoNSa+AfVw23nWXnJrz6QE2dUxLw3F4BxZJC7wmrfpXJfu2vAgvXX7FPyFIoKuy7/QvqIAlsOlTBAu4BpXh23sWj4179yit3ekhgh8aKyJRKFgjYVsYC8zyKRVqKcaveo7Elx7esDiHFtyUBYojAM7PzrLQU41I9hRPK/CoWSEivwlfJlQiNKIKfnx6uC3Pw/HN6kZZiTFdIFa9zmNzc0bNOgYEwHzTH0VW/1d58xa3e3rfaUktXzwJH8i04nWsjCVlgmTsLiMSsJ9S5cyZlfbtIyI4iFgs6f28hd2m4UDBH5RU8VQ6mkGBY7IGoFyWCnA8RjEf48E/o/P32dkYS+PxSJQv8fLkBP10oxd79BdgSkiO34DpTxbw9LXMI70zSihLegq6FxARar4+cpqoIsRR7UIVDaEY8Boawr68Lka3N2GW5zURpTPg49iiMNxqg01Yj4YAB3h7hCPbMlNm0RDWE0BeyEDhdK+Mr6MvleyXj5NpZuwdSmg4hDfEw4AdcRQY6mTO/25lEWzVzpPImlodshCAIfPX2oiZERUTTa5aICVEz+9bIYM+bF1hAOcUoUvg6wdhASyEMHlr7WOfh+yRxFikOktA7rYym9ToyLZeZI79kcNjcBQs4uPHOr1g0302C20gOzyKJv4UTGwR9F90Lwj+NrizAl8J1OAuiADmoEK8xVztLcLHWgOSMU1CGbsFd2w1EH4yGo6sXqxQ+yEzS0JHDj69XExz+2Wwtdk8xESQx/HPiqng8uBqpDivSYYeB6UEl09p/HbamXJRdz2SBjo5GFrilr0B+XKEcfuo9Fb5ZnI24F3WIebKQYIH9wqUNwkimFYmRD3FGFJ3pEKFlADNL9PYXskR3ZzWHM/W9sJwqh0apl8OTZmmROL1AFtgrFMUKoxlHT/gxIBEEiZAAca8lA921JjgaaxnctJEA3Yzcgnp99hCBo4IZCZOLvhNGO2L/ZgXEPSwgNUHHzqp0EmBQVAinUQuxoIWQW9B4qYYIcPWjHSAidJAA099+kgQIDsb5NIgJp4FzZhbo/r4GJVuzuQWVSxbSppmIsTUAbMuWBAgKby1PgN0Ugy5VPNMf+wkhSbDA3YNm5AWqqAVZ4qxgrh/1voCeMAcJiH3xzD3rfg63pkegJkmJhi83om2nH+5vXI2BzTvwaPsxOA/nkwC1QBIskDXDwBL04BnV+pMAIfYe5PAa42aUpgSj+IAPc2O7wikJPAhYK0s0hqWRgNQCCTA6waAc1TfA0boBJPDAFs7hJckrYIhdDN3OJQQL1Aa5nCcavZf+dtdzLYhyv09RtCYO+pUnSEBuIX9yiXrEAujwsZAAUZ/n4ZTC1VGvihlhL93Kend5BO0f0udpezW7vh6kne+m07j4D2QvU0LnfoAldK7pyH36PMzTCttHFF7+4yuvoW25s6dmBYdfO70QxYlz24wxLyfRe8IwQ2IkqHbZWkYSmrmJJMAYZ6S6DyvQWzM/Ugq3qhbk0P4w+AcEn49wKDBvZmq0ZuaJJhKg8xEJEFyxFDj2kaVJhm/Exzgs8p/7g/sHFrwYQ6sZS7gAAAAASUVORK5CYII=",
+	"darkStar":
+		"iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAAXNSR0IArs4c6QAAAFdQTFRFR3BMoKCgZGRkwcHBXFxcYmJisrKyX19fs7Oz0tLSzMzMgICAXFxcnJycy8vLXFxc0NDQx8fHwcHBu7u7sbGxp6enoKCgmJiYj4+PhISEfHx8bGxsXFxcEekSJAAAABB0Uk5TABQuUVFpjpSmqru7yN/i6I5wZV0AAAEXSURBVHjarZPbEoMgDEQFxNRWa8Vy5/+/swl4Y6b1qfvm7CEbdqT5u4S49pma2SVwW9T9MuC9qFlcBIwIXIV0mibMP0O4KcDPkHEDnux7gDPvArz6ejJvJQA83AG8nve+7zohBGsgoWL0zjlbACJ29Q0b0A8ebWv0NmHeKLoQm5AggPwCqAzs2/KVKANIiBx+TSwotenoo01E0JIUskmd+pJIBGc1ATtU9QkF0NoYvWJdXVZK3hljrLOWGKREBUDewbosa0j1hCHF7PkQfGasHc8+wxXQ9THm2n2GOTnHPb0P6BbFQIysV4jFBihIjOFxAqaUNUiGcXJYmfMlURPw/RvyCX4ucmjr36wFjDtWKIdrMQn/ec0f7Qoj5jV01pcAAAAASUVORK5CYII=",
+	"starAmount":"133",
+	"starsShown":7
+}
