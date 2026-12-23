@@ -1,0 +1,25 @@
+// Stardust 64 Demo 1.4.1
+// layout by @g0ldyosh
+{
+	"courseDescription":[
+		{"text":"Main Courses","Type":2},
+		{"text":"01","starMask":127,"offset":12,"Type":1},
+		{"text":"02","starMask":127,"offset":13,"Type":1},
+		{"text":"03","starMask":127,"offset":14,"highlightStarMask":4,"highlightOffset":11,"Type":1},
+		{"text":"04","starMask":127,"offset":16,"Type":1}
+	],
+	"secretDescription":[
+		{"text":"The City","Type":2},
+		{"text":"","starMask":65,"offset":32,"Type":1},
+		{"text":"Haunted Sky Spires","Type":2},
+		{"text":"WC","starMask":1,"offset":34,"highlightStarMask":2,"highlightOffset":11,"Type":1},
+		{"text":"Bowser's Crystal Realm","Type":2},
+		{"text":"","starMask":65,"offset":29,"Type":1}
+	],
+	"goldStar":
+		"iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAAXNSR0IArs4c6QAAAAlwSFlzAAAuIwAALiMBeKU/dgAAAbNQTFRFR3BM+4733ULx4EH11z7t20Ts/+z8/9D4/rP34lDx+mf771r8/+v6/pzx/+X9/pvx/6fu/////5bn/4vs/5vtvi3R/+z5//L7/6butCXE+4b3/nXy+nz26Ev6/63w3jv25En53ULw+Jj84kb682v/lxag/9H595X///z+/8r4////////sibB//X9/8Tx8132dAB0/+T1qyq0/4/pcwBzlxyc/3P3/5Pn//////X85kn6/+z5+2z5/3zv8l////////7///j9kBaY/XH3oyOu/+z68l/6/43rniCl//D7/tX0+2z2//v+2EPo+mj4/+f4/8Lz/+L5BAEF/8v3/3f0/4jrzDLg/5Xs/9z2wC3U5UP4//X9syjC/K/6qyO61TfpmByk4Uzu/7f0/av0zjzZkyCf6lH3/3vx5sve/8nx6En6/4PtsS66/57pwzrNqSqz7Fj0tzXA2Evl1qnLFBATUlJSwL6/27zRggyIwzXO/aT0ty/J3jn19YD86ljq9o386nTdm5OZq6qr5eLkenp6JCQk34/KfkJyhiSToTmpwX6wvKK0YCJjvVyxh4eH2ZbMNDQ0SsfCxQAAAD90Uk5TAFGJDh5Ch/4NMEnvW75rIIrJ0ydjxKIhcgSMY8OYktzL/vxs75/b5y45c/CsNpfmEd0oNnDWo4+67/G/gIA8N2Z3MAAAAhNJREFUeNqtk1dz2kAUhWUwyEDcK+7Y6b33RL0gISGJjui99+Lend5+chQyCWjG8OSzT3fOt7Pn7t4FLl1jtwb74+D1kYHAqEjoB/lDQcKG3Ozvj9xwIDA02R9YDNphCIJu9/MNO4IMKboz3wdYjnmhjl5e7G/uOxAItikLHlM7wzrdpmZl3XQo2iAbgRAy8urN3Oq7t0ad7rEZ0FhSJElihxvxoGA9ychi+9hOeIVimiVrVRq9BmjX94MgYycI2Wo9bf4QmfOzjFDMswcHpQIemjUrB5jiIAF3wrWOW5l28/QLhZHRUoHGfWvaTndXYwyi2DDSap61679OvvOVRDlC+9xrw0BH7zdAK6wA1q+NRv2ndP65VlV2h/deG4C/Mg85/gCIvS5JniNJ+lSmcfeenzR2G10QZYUgMo2PafablEQDYT+JLQE90iPKFXiFD0dkqlbFUXeOdy4CvboHQ7KYjbsqFi5RwlGfH3M9UQF6JQETc5HcLl7Gk2jIz1ILKmAStnsFCotu4xE0iaKhKJYeVU0KTIAOD1bZplGcTkYiIQvvpHqH8woBZnecJFfYQgOBwK7PHc6x1FAPMMc44hQfTdBbd2fdYY7jcinW9aIHeMTEKCyVePb0ofI2mgc8z7KYa6rrz3uzHqdpxfCvNj53pvN5z3g3QtazvKRVpZ6Zoooz/8v7E9OAWsoYTE+sXs5v/g32J4k3Rbys5QAAAABJRU5ErkJggg==",
+	"darkStar":
+		"iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAAXNSR0IArs4c6QAAAAlwSFlzAAAuIwAALiMBeKU/dgAAARpQTFRFAAAAiUyMi2SFi2+Hj4KNgHqAiWiDiFSJikmOgVKCimaJf3R8gECJZjpqeDeAY0hmi4WJfGx6jFqMe2d5jISLfXt9h3mIdXN1jm6HkIiPhVCEdFZwjY2Ne2B3jk2Pd2dzd2t5dXR1fkKHfn5+TxxPi2mEYitkbzB1i4uLj4yNcTN5lIiPh0KReWZ6hYSFioeJd3R3jIuMjV2Ig3uBgXN/f35/bj1zeF15dmJ3d251g4KDjlSMgESGZDhngGp/kI+Qi2yHhU6IgWZ/bVZvjXmJaUJsjn2KioKIeGh4ezuBgVt/dUp5iWWHcGhwbF1ue3h6cnJybjV0hV+CkYGNhVeIh3iEfVCBj3GNhlyAXSpgh0uObUlwVCJWekd+Q0gdqwAAAC50Uk5TAJvQZQlGiWXt+g43iRAdMWe9LI8ggefylom9J8EgQXncpEPFcEvWrFOay93WT7hH6ZMAAAHhSURBVHjarZNXd6JAGEDR2GJ0E9eo6XV7YYYylAEREAEpQhSwZf//39g5Pri4J/qUy+O9MGeGb6h35/7ksD/vdesHg5aMOof8bx4BeLrf17syBPHz/qCdAjqi8dk+/9HlIYoh3TvfExR5iCGOAbp521c9N4pijOgY/rfIh6enaqNwdRxwxNIYRbj3/NjudMrl8jVFNcarlWEkga5pGk20DGGMcSSHEHJhCB+p5i9jbs84h8MAI0RzTgxgxLkhn8pyyLVKZIGabgGGPABhGnEylGVXklxpMnHDh+Zmd7W5zQwYGhDNyXxqiro4lCbuRHq4pTbcsTNnQDMMcng+lcyA6CEptO7pdoNz8gVAc6nNi95UHA5FSTQlrUxtOZoBEoDU0j0v89dDUSTBEZXjcjAAjK2ZgZ8l2Wjte6ZZofKckMDh9UWS+f56NPITT9sdrUuGcVJtmv0R+iOCkHnm/U5ww3C25iXEbxAMdtrK+9LAsdKANYT+UugLBJWd6qVc8A1Yls4a6svr8oUgjFX1ePo5F3yf2fOFoY6Xr19/jIlVV4ritXPBT/K+oo6/fGqSf9OoKYqhKGwxdxtmFqvUCtuTvSsQzwa32+DMZq+q9Z35rhbZxb+jvKhcvzHClYv3uc1/Aa0rZdRG8QufAAAAAElFTkSuQmCC",
+	"starAmount":"33",
+	"starsShown":7
+}
